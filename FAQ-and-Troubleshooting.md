@@ -206,7 +206,7 @@ Access in view:
 
 #### Q: How do I connect to a database?
 
-**A:** See the [Database Integration](Database-Integration.md) guide. Quick example with PDO:
+**A:** See the [Database Integration](Database-Integration) guide. Quick example with PDO:
 
 1. Add credentials to `.env`:
 ```env
@@ -261,7 +261,7 @@ vendor/bin/phinx migrate
 ```
 
 2. **Eloquent migrations**:
-Create custom migration scripts (see [Database Integration](Database-Integration.md))
+Create custom migration scripts (see [Database Integration](Database-Integration))
 
 3. **Manual SQL scripts**:
 ```bash
@@ -272,7 +272,7 @@ mysql -u root -p myapp < migrations/001_create_users.sql
 
 #### Q: How do I create a layout template?
 
-**A:** See the [Views & Templates](Views-and-Templates.md) guide. Quick example:
+**A:** See the [Views & Templates](Views-and-Templates) guide. Quick example:
 
 **view/layout.php:**
 ```php
@@ -655,14 +655,14 @@ Fatal error: Uncaught TypeError: Cannot access offset...
 
 ## Additional Resources
 
-- [Getting Started Guide](Getting-Started.md)
-- [Installation Guide](Installation.md)
-- [Controllers Guide](Controllers.md)
-- [Views & Templates](Views-and-Templates.md)
-- [Routing Guide](Routing.md)
-- [Database Integration](Database-Integration.md)
-- [Docker Deployment](Docker-Deployment.md)
-- [Best Practices & Security](Best-Practices.md)
+- [Getting Started Guide](Getting-Started)
+- [Installation Guide](Installation)
+- [Controllers Guide](Controllers)
+- [Views & Templates](Views-and-Templates)
+- [Routing Guide](Routing)
+- [Database Integration](Database-Integration)
+- [Docker Deployment](Docker-Deployment)
+- [Best Practices & Security](Best-Practices)
 
 ---
 

@@ -717,7 +717,7 @@ public function show(Request $req, Response $resp, array $args): Response
 
 ## Next Steps
 
-- Learn about [Views & Templates](Views-and-Templates.md)
-- Understand [Routing](Routing.md) in detail
-- Explore [Database Integration](Database-Integration.md)
-- Read [Best Practices & Security](Best-Practices.md)
+- Learn about [Views & Templates](Views-and-Templates)
+- Understand [Routing](Routing) in detail
+- Explore [Database Integration](Database-Integration)
+- Read [Best Practices & Security](Best-Practices)

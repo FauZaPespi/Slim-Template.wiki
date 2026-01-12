@@ -6,50 +6,50 @@ Welcome to the complete documentation for **Slim-Template** - a production-ready
 
 ### Getting Started
 
-1. **[Home](Home.md)** - Introduction and overview of Slim-Template
-2. **[Getting Started](Getting-Started.md)** - Quick start guide with your first application
-3. **[Installation](Installation.md)** - Comprehensive installation instructions for all platforms
+1. **[Home](Home)** - Introduction and overview of Slim-Template
+2. **[Getting Started](Getting-Started)** - Quick start guide with your first application
+3. **[Installation](Installation)** - Comprehensive installation instructions for all platforms
 
 ### Core Concepts
 
-4. **[Project Structure](Project-Structure.md)** - Understanding the codebase organization
-5. **[Controllers](Controllers.md)** - Creating and managing controllers
-6. **[Views & Templates](Views-and-Templates.md)** - Working with PHP-View templates and layouts
-7. **[Routing](Routing.md)** - Defining routes and handling HTTP requests
+4. **[Project Structure](Project-Structure)** - Understanding the codebase organization
+5. **[Controllers](Controllers)** - Creating and managing controllers
+6. **[Views & Templates](Views-and-Templates)** - Working with PHP-View templates and layouts
+7. **[Routing](Routing)** - Defining routes and handling HTTP requests
 
 ### Advanced Topics
 
-8. **[Configuration](Configuration.md)** - Environment variables and application settings
-9. **[Database Integration](Database-Integration.md)** - Using PDO, Eloquent ORM, and managing data
-10. **[Docker Deployment](Docker-Deployment.md)** - Deploying and managing with Docker
-11. **[Best Practices & Security](Best-Practices.md)** - Security guidelines and coding standards
+8. **[Configuration](Configuration)** - Environment variables and application settings
+9. **[Database Integration](Database-Integration)** - Using PDO, Eloquent ORM, and managing data
+10. **[Docker Deployment](Docker-Deployment)** - Deploying and managing with Docker
+11. **[Best Practices & Security](Best-Practices)** - Security guidelines and coding standards
 
 ### Help & Support
 
-12. **[FAQ & Troubleshooting](FAQ-and-Troubleshooting.md)** - Common questions and solutions
+12. **[FAQ & Troubleshooting](FAQ-and-Troubleshooting)** - Common questions and solutions
 
 ## Quick Links by Topic
 
 ### For Beginners
-- [Getting Started](Getting-Started.md) - Start here!
-- [Installation Guide](Installation.md)
-- [Project Structure](Project-Structure.md)
+- [Getting Started](Getting-Started) - Start here!
+- [Installation Guide](Installation)
+- [Project Structure](Project-Structure)
 
 ### Building Features
-- [Controllers Guide](Controllers.md)
-- [Views & Templates](Views-and-Templates.md)
-- [Routing Guide](Routing.md)
+- [Controllers Guide](Controllers)
+- [Views & Templates](Views-and-Templates)
+- [Routing Guide](Routing)
 
 ### Database & Data
-- [Database Integration](Database-Integration.md)
-- [Configuration](Configuration.md)
+- [Database Integration](Database-Integration)
+- [Configuration](Configuration)
 
 ### Deployment
-- [Docker Deployment](Docker-Deployment.md)
-- [Best Practices](Best-Practices.md)
+- [Docker Deployment](Docker-Deployment)
+- [Best Practices](Best-Practices)
 
 ### Getting Help
-- [FAQ & Troubleshooting](FAQ-and-Troubleshooting.md)
+- [FAQ & Troubleshooting](FAQ-and-Troubleshooting)
 
 ## About This Documentation
 

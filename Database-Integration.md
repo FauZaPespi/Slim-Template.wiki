@@ -833,6 +833,6 @@ Never expose database errors to users in production.
 
 ## Next Steps
 
-- Learn about [Docker Deployment](Docker-Deployment.md)
-- Review [Best Practices & Security](Best-Practices.md)
-- Check [FAQ & Troubleshooting](FAQ-and-Troubleshooting.md)
+- Learn about [Docker Deployment](Docker-Deployment)
+- Review [Best Practices & Security](Best-Practices)
+- Check [FAQ & Troubleshooting](FAQ-and-Troubleshooting)

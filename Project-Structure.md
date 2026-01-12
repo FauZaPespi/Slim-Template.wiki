@@ -456,7 +456,7 @@ $app->get('/admin', [AdminController::class, 'index'])
 
 ## Next Steps
 
-- Learn about [Controllers](Controllers.md)
-- Understand [Views & Templates](Views-and-Templates.md)
-- Explore [Routing](Routing.md)
-- Set up [Database Integration](Database-Integration.md)
+- Learn about [Controllers](Controllers)
+- Understand [Views & Templates](Views-and-Templates)
+- Explore [Routing](Routing)
+- Set up [Database Integration](Database-Integration)

@@ -771,6 +771,6 @@ Keep README.md updated with:
 
 ## Next Steps
 
-- Review [FAQ & Troubleshooting](FAQ-and-Troubleshooting.md)
-- Check [Docker Deployment](Docker-Deployment.md)
-- Explore [Database Integration](Database-Integration.md)
+- Review [FAQ & Troubleshooting](FAQ-and-Troubleshooting)
+- Check [Docker Deployment](Docker-Deployment)
+- Explore [Database Integration](Database-Integration)

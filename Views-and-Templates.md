@@ -730,7 +730,7 @@ return $renderer->render($resp, "user/show.php", [...]);
 
 ## Next Steps
 
-- Learn about [Routing](Routing.md)
-- Explore [Controllers](Controllers.md) in depth
-- Read [Best Practices & Security](Best-Practices.md)
-- Set up [Database Integration](Database-Integration.md)
+- Learn about [Routing](Routing)
+- Explore [Controllers](Controllers) in depth
+- Read [Best Practices & Security](Best-Practices)
+- Set up [Database Integration](Database-Integration)

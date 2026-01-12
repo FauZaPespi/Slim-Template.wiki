@@ -688,7 +688,7 @@ $app->post('/checkout', [ CheckoutController::class, 'process' ]);
 
 ## Next Steps
 
-- Learn about [Controllers](Controllers.md)
-- Explore [Middleware](Best-Practices.md#middleware)
-- Read [Configuration](Configuration.md)
-- Implement [Database Integration](Database-Integration.md)
+- Learn about [Controllers](Controllers)
+- Explore [Middleware](Best-Practices#middleware)
+- Read [Configuration](Configuration)
+- Implement [Database Integration](Database-Integration)

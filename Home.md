@@ -41,13 +41,13 @@ Built with production deployment in mind, featuring:
 ## Quick Links
 
 - **[Getting Started](Getting-Started)** - Your first steps with Slim-Template
-- **[Installation Guide](Installation.md)** - Detailed installation instructions
-- **[Project Structure](Project-Structure.md)** - Understanding the codebase layout
-- **[Controllers](Controllers.md)** - Creating and managing controllers
-- **[Views & Templates](Views-and-Templates.md)** - Working with views and layouts
-- **[Routing](Routing.md)** - Defining application routes
-- **[Configuration](Configuration.md)** - Environment and app configuration
-- **[Docker Deployment](Docker-Deployment.md)** - Running with Docker
+- **[Installation Guide](Installation)** - Detailed installation instructions
+- **[Project Structure](Project-Structure)** - Understanding the codebase layout
+- **[Controllers](Controllers)** - Creating and managing controllers
+- **[Views & Templates](Views-and-Templates)** - Working with views and layouts
+- **[Routing](Routing)** - Defining application routes
+- **[Configuration](Configuration** - Environment and app configuration
+- **[Docker Deployment](Docker-Deployment)** - Running with Docker
 
 ## Requirements
 
@@ -74,7 +74,7 @@ Built with production deployment in mind, featuring:
 New to Slim-Template? Start with the **[Getting Started Guide](Getting-Started.md)** to create your first application.
 
 Already familiar? Jump to specific topics:
-- [Controllers Guide](Controllers.md)
-- [Routing Guide](Routing.md)
-- [Database Integration](Database-Integration.md)
-- [Best Practices](Best-Practices.md)
+- [Controllers Guide](Controllers)
+- [Routing Guide](Routing)
+- [Database Integration](Database-Integration)
+- [Best Practices](Best-Practices)

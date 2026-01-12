@@ -766,6 +766,6 @@ docker run --rm -v slim_mysql_data:/data -v $(pwd):/backup alpine tar xzf /backu
 
 ## Next Steps
 
-- Review [Best Practices & Security](Best-Practices.md)
-- Check [FAQ & Troubleshooting](FAQ-and-Troubleshooting.md)
-- Learn about [Configuration](Configuration.md)
+- Review [Best Practices & Security](Best-Practices)
+- Check [FAQ & Troubleshooting](FAQ-and-Troubleshooting)
+- Learn about [Configuration](Configuration)

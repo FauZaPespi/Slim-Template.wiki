@@ -728,7 +728,7 @@ SESSION_NAME=slim_session
 
 ## Next Steps
 
-- Set up [Database Integration](Database-Integration.md)
-- Learn about [Docker Deployment](Docker-Deployment.md)
-- Read [Best Practices & Security](Best-Practices.md)
-- Review [FAQ & Troubleshooting](FAQ-and-Troubleshooting.md)
+- Set up [Database Integration](Database-Integration)
+- Learn about [Docker Deployment](Docker-Deployment)
+- Read [Best Practices & Security](Best-Practices)
+- Review [FAQ & Troubleshooting](FAQ-and-Troubleshooting)

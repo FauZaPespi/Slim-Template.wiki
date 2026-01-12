@@ -480,7 +480,7 @@ docker-compose exec php chown -R www-data:www-data /var/www/html
 ## Next Steps
 
 After successful installation:
-1. Read the [Project Structure](Project-Structure.md) guide
-2. Learn about [Controllers](Controllers.md)
-3. Explore [Routing](Routing.md)
-4. Set up [Database Integration](Database-Integration.md)
+1. Read the [Project Structure](Project-Structure) guide
+2. Learn about [Controllers](Controllers)
+3. Explore [Routing](Routing)
+4. Set up [Database Integration](Database-Integration)

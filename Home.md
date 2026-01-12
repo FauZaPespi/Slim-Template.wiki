@@ -40,7 +40,7 @@ Built with production deployment in mind, featuring:
 
 ## Quick Links
 
-- **[Getting Started](Getting-Started.md)** - Your first steps with Slim-Template
+- **[Getting Started](Getting-Started)** - Your first steps with Slim-Template
 - **[Installation Guide](Installation.md)** - Detailed installation instructions
 - **[Project Structure](Project-Structure.md)** - Understanding the codebase layout
 - **[Controllers](Controllers.md)** - Creating and managing controllers

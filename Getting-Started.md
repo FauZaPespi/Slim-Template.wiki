@@ -226,12 +226,12 @@ $userId = $args['id'] ?? null;
 
 Now that you have a basic understanding, explore these topics:
 
-- **[Installation Guide](Installation.md)** - Detailed installation and configuration
-- **[Project Structure](Project-Structure.md)** - In-depth look at the project organization
-- **[Controllers](Controllers.md)** - Learn more about creating controllers
-- **[Views & Templates](Views-and-Templates.md)** - Master the templating system
-- **[Routing](Routing.md)** - Advanced routing techniques
-- **[Database Integration](Database-Integration.md)** - Connect to databases
+- **[Installation Guide](Installation)** - Detailed installation and configuration
+- **[Project Structure](Project-Structure)** - In-depth look at the project organization
+- **[Controllers](Controllers)** - Learn more about creating controllers
+- **[Views & Templates](Views-and-Templates)** - Master the templating system
+- **[Routing](Routing)** - Advanced routing techniques
+- **[Database Integration](Database-Integration)** - Connect to databases
 
 ## Troubleshooting
 
@@ -276,6 +276,6 @@ docker-compose exec php composer install
 
 ## Getting Help
 
-- Check the [FAQ & Troubleshooting](FAQ-and-Troubleshooting.md) page
+- Check the [FAQ & Troubleshooting](FAQ-and-Troubleshooting) page
 - Review the [Slim Framework Documentation](https://www.slimframework.com/)
 - Open an issue on [GitHub](https://github.com/FauZaPespi/Slim-Template/issues)
